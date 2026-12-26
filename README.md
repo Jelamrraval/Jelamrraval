@@ -26,14 +26,17 @@ I'm a **Computer Engineering student** who likes turning ideas into working proj
 - 🤝 **Open to:** collaborating on impactful software and AI projects
 - 📿 **Creating:** devotional and inspirational content at [DivineDiary.JR](https://youtube.com/@DivineDiary.JR_YT)
 
-<!--
 ## 🚀 Featured Projects
-Fill this in with your real projects, then delete these comment markers.
 
 | Project | What it does | Built with |
 |---|---|---|
-| [Name](repo-link) | One line on the problem it solves | Python, Django |
--->
+| [**QuizFusion**](https://github.com/Jelamrraval/QuizFusion) | MCQ learning platform with login, instant feedback and progress tracking | HTML |
+| [**Expense Tracker**](https://github.com/Jelamrraval/Expence-tracker) | Manages daily expenses with CSV-based storage | Flask, HTML, CSS, JavaScript |
+| [**Jack**](https://github.com/Jelamrraval/Jack-Mathematics-AI-expert) | AI maths helper that solves problems conversationally | JavaScript |
+| [**TaskFlow**](https://github.com/Jelamrraval/TaskFlow-) | Task manager that saves your tasks in the browser | HTML, Local Storage |
+| [**Dot Art**](https://github.com/Jelamrraval/Dot_art) | Turns AI-generated images into particle animations | HTML, CSS, JavaScript |
+
+🌐 More about me in my [portfolio repository](https://github.com/Jelamrraval/Portfolioweb).
 
 ---
 
@@ -55,6 +58,7 @@ Fill this in with your real projects, then delete these comment markers.
 
 ### ⚙️ Backend
 ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
+![Flask](https://img.shields.io/badge/flask-%23000000.svg?style=for-the-badge&logo=flask&logoColor=white)
 ![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
 ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
 
