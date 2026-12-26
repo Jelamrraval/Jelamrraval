@@ -26,15 +26,17 @@ I'm a **Computer Engineering student** who likes turning ideas into working proj
 - 🤝 **Open to:** collaborating on impactful software and AI projects
 - 📿 **Creating:** devotional and inspirational content at [DivineDiary.JR](https://youtube.com/@DivineDiary.JR_YT)
 
+---
+
 ## 🚀 Featured Projects
 
 | Project | What it does | Built with |
 |---|---|---|
-| [**QuizFusion**](https://github.com/Jelamrraval/QuizFusion) | MCQ learning platform with login, instant feedback and progress tracking | HTML |
-| [**Expense Tracker**](https://github.com/Jelamrraval/Expence-tracker) | Manages daily expenses with CSV-based storage | Flask, HTML, CSS, JavaScript |
-| [**Jack**](https://github.com/Jelamrraval/Jack-Mathematics-AI-expert) | AI maths helper that solves problems conversationally | JavaScript |
-| [**TaskFlow**](https://github.com/Jelamrraval/TaskFlow-) | Task manager that saves your tasks in the browser | HTML, Local Storage |
-| [**Dot Art**](https://github.com/Jelamrraval/Dot_art) | Turns AI-generated images into particle animations | HTML, CSS, JavaScript |
+| 🧠 [**QuizFusion: Smart Learning Platform**](https://github.com/Jelamrraval/QuizFusion) | MCQ learning with login, instant feedback and progress tracking | HTML |
+| 💰 [**SpendWise: Expense Tracker**](https://github.com/Jelamrraval/Expence-tracker) | Manages daily expenses with CSV-based storage | Flask, HTML, CSS, JavaScript |
+| 🤖 [**Jack: AI Math Expert**](https://github.com/Jelamrraval/Jack-Mathematics-AI-expert) | Solves maths problems in a simple, conversational way | JavaScript |
+| ✅ [**TaskFlow: Productivity Manager**](https://github.com/Jelamrraval/TaskFlow-) | Creates and manages tasks, saved in the browser | HTML, Local Storage |
+| ✨ [**DotVerse: Particle Art**](https://github.com/Jelamrraval/Dot_art) | Turns AI-generated images into particle animations | HTML, CSS, JavaScript |
 
 🌐 More about me in my [portfolio repository](https://github.com/Jelamrraval/Portfolioweb).
 
